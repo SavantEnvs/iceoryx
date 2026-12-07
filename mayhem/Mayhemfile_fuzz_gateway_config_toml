@@ -1,0 +1,11 @@
+project: savantenvs/iceoryx
+target: fuzz-gateway-config-toml
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-gateway-config-toml/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_gateway_config_toml
+    libfuzzer: true
+    timeout: 5

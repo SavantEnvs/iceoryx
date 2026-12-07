@@ -1,0 +1,11 @@
+project: savantenvs/iceoryx
+target: fuzz-roudi-cmdline
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-roudi-cmdline/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_roudi_cmdline
+    libfuzzer: true
+    timeout: 5

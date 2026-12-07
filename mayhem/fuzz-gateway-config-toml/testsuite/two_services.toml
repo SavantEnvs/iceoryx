@@ -1,0 +1,9 @@
+[[services]]
+service = "Radar"
+instance = "FrontLeft"
+event = "Object"
+
+[[services]]
+service = "Camera"
+instance = "Rear"
+event = "Image"

@@ -1,0 +1,4 @@
+[[services]]
+service = "a_b"
+instance = "c1"
+event = "_d"

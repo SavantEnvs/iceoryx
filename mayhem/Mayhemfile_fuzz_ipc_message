@@ -1,0 +1,11 @@
+project: savantenvs/iceoryx
+target: fuzz-ipc-message
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-ipc-message/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_ipc_message
+    libfuzzer: true
+    timeout: 5

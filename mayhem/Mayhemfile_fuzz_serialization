@@ -1,0 +1,11 @@
+project: savantenvs/iceoryx
+target: fuzz-serialization
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-serialization/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_serialization
+    libfuzzer: true
+    timeout: 5
